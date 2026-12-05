@@ -19,5 +19,6 @@ test("opens offline after the first visit", async ({ page, context }) => {
   await page.reload();
   await expect(page.locator(".grid")).toBeVisible({ timeout: 30_000 });
   await expect(page.locator(".chip").first()).toBeVisible();
+  await expect(page.locator(".sync-btn")).toHaveText(/^● Offline · [A-Z2-9]{4}$/);
   expect(errors).toEqual([]);
 });

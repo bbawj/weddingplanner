@@ -7,6 +7,7 @@ import {
   WebSocketUrl,
   type AppOwnerEvolu,
 } from "@evolu/common";
+import { syncStateToOwnerSyncStatus } from "@evolu/common/local-first";
 import { createEvoluDeps, createRun } from "@evolu/web";
 import { Schema } from "./schema";
 
@@ -30,25 +31,53 @@ const app = await run.orThrow(
   }),
 );
 
+let db: Db | null = null;
 export async function openDb(): Promise<Db> {
   const current = app.current.get();
   if (!current) throw new Error("No owner open on this device");
-  return current.evolu;
+  return (db = await current.evolu);
 }
 
 // ---------- Sync status ----------
 
-export type SyncStatus = "connecting" | "connected" | "offline";
+export type SyncStatus = "syncing" | "synced" | "offline" | "error";
 
-/** State of the connection to the relay, as the shared worker reports it. */
+/**
+ * This planner's sync with the relay: "syncing" while connecting or exchanging changes,
+ * "synced" once this device and the relay have each other's changes, "offline" while
+ * changes wait on this device. It says nothing about whether the other phone is online.
+ */
 export function syncStatus(): SyncStatus {
-  const state = run.deps.syncState.get();
-  const conns = (state?.transports ?? []).map((t) => t.connection.type);
-  if (conns.includes("Open")) return "connected";
-  if (conns.length === 0 || conns.includes("Connecting")) return "connecting";
-  return "offline";
+  if (!navigator.onLine) return "offline"; // Evolu reports "connecting" for a while when offline
+  if (!db) return "syncing";
+  const status = syncStateToOwnerSyncStatus(run.deps.syncState.get(), db.name, db.appOwner.id);
+  return status.type === "Synced" ? "synced" : status.type === "Syncing" ? "syncing" : status.type === "Error" ? "error" : "offline";
 }
-export const onSyncStatus = (fn: () => void): (() => void) => run.deps.syncState.subscribe(fn);
+
+/** Details of a sync error, for the panel. */
+export function syncError(): string | null {
+  if (!db) return null;
+  const status = syncStateToOwnerSyncStatus(run.deps.syncState.get(), db.name, db.appOwner.id);
+  return status.type === "Error" ? JSON.stringify(status.error).slice(0, 200) : null;
+}
+
+export function onSyncStatus(fn: () => void): () => void {
+  addEventListener("online", fn);
+  addEventListener("offline", fn);
+  const unsubscribe = run.deps.syncState.subscribe(fn);
+  return () => (removeEventListener("online", fn), removeEventListener("offline", fn), unsubscribe());
+}
+
+/** Short code for this planner; linked devices show the same one. */
+export function plannerCode(): string {
+  const id = app.current.get()?.appOwner.id ?? "";
+  const alphabet = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"; // no 0/O, 1/I/L
+  let h = 2166136261;
+  for (const ch of id) h = Math.imul(h ^ ch.charCodeAt(0), 16777619) >>> 0; // FNV-1a
+  let code = "";
+  for (let i = 0; i < 4; i++, h = Math.floor(h / alphabet.length)) code += alphabet[h % alphabet.length];
+  return code;
+}
 
 // ---------- Owner / linking ----------
 

@@ -6,6 +6,8 @@ import { openApp, snapshot, withStore } from "./helpers";
 import { startRelayProxy, type RelayProxy } from "./relay-proxy";
 
 const SYNC_TIMEOUT = 60_000;
+const SYNCED = /^● Synced · [A-Z2-9]{4}$/;
+const code = (d: Device) => d.page.locator(".sync-btn").textContent().then((t) => t!.split(" · ")[1]);
 
 interface Device { page: Page; proxy: RelayProxy; close(): Promise<void> }
 
@@ -18,7 +20,7 @@ async function device(testInfo: TestInfo, name: string): Promise<Device> {
   });
   const page = ctx.pages()[0];
   await openApp(page, `/?relay=${encodeURIComponent(proxy.url)}`);
-  await expect(page.locator(".sync-btn")).toHaveText("● Synced", { timeout: SYNC_TIMEOUT });
+  await expect(page.locator(".sync-btn")).toHaveText(SYNCED, { timeout: SYNC_TIMEOUT });
   return { page, proxy, close: async () => (await ctx.close(), await proxy.close()) };
 }
 
@@ -54,7 +56,11 @@ async function linkedPair(testInfo: TestInfo) {
     s.updateActionItem(s.addActionItem(sax.id, "prep"), { text: "Prepare song list" });
   });
   const b = await device(testInfo, "B");
+  const [codeA, codeBefore] = [await code(a), await code(b)];
+  expect(codeBefore).not.toBe(codeA); // B starts with a planner of its own
   await link(b, await wordsOf(a));
+  await expect(b.page.locator(".sync-btn")).toHaveText(SYNCED, { timeout: SYNC_TIMEOUT });
+  expect(await code(b)).toBe(codeA); // linked devices show the same planner code
   return { a, b };
 }
 
@@ -74,7 +80,17 @@ test.describe("sync @relay", () => {
     expect(await snapshot(b.page)).toEqual(expected);
 
     // Both directions: an edit on B reaches A.
+    // The status shows the upload: Syncing…, then Synced. (The button is re-created on redraws, so sample it.)
+    await b.page.evaluate(() => {
+      const w = window as unknown as { statuses: string[] };
+      w.statuses = [];
+      setInterval(() => {
+        const s = document.querySelector(".sync-btn")?.className.replace("sync-btn ", "") ?? "";
+        if (w.statuses.at(-1) !== s) w.statuses.push(s);
+      }, 20);
+    });
     await withStore(b.page, (s) => s.updateEvent(s.addEvent(s.timeBlocks[5].id, "friends"), { description: "Added on B" }));
+    await expect.poll(() => b.page.evaluate(() => (window as unknown as { statuses: string[] }).statuses), { timeout: SYNC_TIMEOUT }).toEqual(["synced", "syncing", "synced"]);
     await expect
       .poll(() => snapshot(a.page).then((s) => s.descriptions.includes("Added on B")), { timeout: SYNC_TIMEOUT })
       .toBe(true);
@@ -87,7 +103,7 @@ test.describe("sync @relay", () => {
     await expect.poll(() => snapshot(b.page).then((s) => s.prep), { timeout: SYNC_TIMEOUT }).toEqual(["Prepare song list"]);
 
     b.proxy.setOnline(false);
-    await expect(b.page.locator(".sync-btn")).toHaveText("● Offline", { timeout: SYNC_TIMEOUT });
+    await expect(b.page.locator(".sync-btn")).toHaveText(/^● Offline · /, { timeout: SYNC_TIMEOUT });
     await withStore(b.page, (s) => s.updateEvent(s.addEvent(s.timeBlocks[6].id, "friends"), { description: "Written offline on B" }));
 
     await openApp(b.page, b.page.url()); // reload while offline: the edit is on the device
@@ -96,7 +112,7 @@ test.describe("sync @relay", () => {
     expect((await snapshot(a.page)).descriptions).not.toContain("Written offline on B");
 
     b.proxy.setOnline(true);
-    await expect(b.page.locator(".sync-btn")).toHaveText("● Synced", { timeout: 120_000 });
+    await expect(b.page.locator(".sync-btn")).toHaveText(SYNCED, { timeout: 120_000 });
     await expect
       .poll(() => snapshot(a.page).then((s) => s.descriptions.includes("Written offline on B")), { timeout: SYNC_TIMEOUT })
       .toBe(true);

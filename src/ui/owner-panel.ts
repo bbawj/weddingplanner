@@ -1,17 +1,33 @@
 // "Sync & devices": connection status, this planner's 24 words, and linking this device to
 // another device's planner. The status button updates itself, without redrawing the page.
-import { devicePersistence, linkDevice, onSyncStatus, ownerMnemonic, parseMnemonic, syncStatus, type SyncStatus } from "../db/client";
+import {
+  devicePersistence,
+  linkDevice,
+  onSyncStatus,
+  ownerMnemonic,
+  parseMnemonic,
+  plannerCode,
+  syncError,
+  syncStatus,
+  type SyncStatus,
+} from "../db/client";
 import { ask } from "./confirm";
 import { h } from "./dom";
 import { inIosBrowser } from "./install-hint";
 
-const LABEL: Record<SyncStatus, string> = { connected: "Synced", connecting: "Connecting…", offline: "Offline" };
+const LABEL: Record<SyncStatus, string> = { synced: "Synced", syncing: "Syncing…", offline: "Offline", error: "Sync error" };
+const DETAIL: Record<SyncStatus, string> = {
+  synced: " Synced. Everything on this device is backed up, and changes from linked devices have arrived.",
+  syncing: " Syncing changes with the relay…",
+  offline: " Offline. Changes are saved on this device and sync when you're back online.",
+  error: " Sync problem. Changes are saved on this device; syncing will retry.",
+};
 
 const buttons = new Set<HTMLElement>();
 const paint = (b: HTMLElement) => {
   const s = syncStatus();
   b.className = `sync-btn ${s}`;
-  b.textContent = `● ${LABEL[s]}`;
+  b.textContent = `● ${LABEL[s]} · ${plannerCode()}`;
 };
 onSyncStatus(() => {
   for (const b of buttons) b.isConnected ? paint(b) : buttons.delete(b);
@@ -35,7 +51,9 @@ function renderStatus(): void {
   const s = syncStatus();
   status.replaceChildren(
     h("span", { class: `sync-dot ${s}` }, "●"),
-    s === "connected" ? " Connected. Changes sync within seconds." : s === "connecting" ? " Connecting to the sync relay…" : " Offline. Changes are saved here and sync when you're back online.",
+    DETAIL[s],
+    ...(s === "error" ? [h("span", { class: "muted" }, ` (${syncError()})`)] : []),
+    h("span", { class: "owner-code" }, " Planner code: ", h("strong", {}, plannerCode()), ". Linked devices show the same code."),
     ...(notPersisted ? [h("strong", { class: "warn" }, " This browser isn't keeping data on this device (private browsing?), so unsynced changes are lost when the tab closes.")] : []),
   );
 }

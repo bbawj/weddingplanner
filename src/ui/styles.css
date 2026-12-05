@@ -242,8 +242,6 @@ input, textarea { font: inherit; color: inherit; }
 
 /* Sync status button (start of the legend bar) and "Sync & devices" panel */
 .sync-btn { border: 1px solid var(--line); background: #fff; border-radius: 10px; padding: 1px 9px; font-size: 12px; color: var(--muted); flex: none; }
-.sync-btn.connected, .sync-dot.connected { color: #2f7d4f; }
-.sync-btn.connecting, .sync-dot.connecting { color: #b8860b; }
 .sync-btn.offline, .sync-dot.offline { color: #a33b3b; }
 .owner-panel { width: min(440px, 92vw); }
 .owner-panel h3 { margin: 0 0 8px; }
@@ -258,3 +256,10 @@ input, textarea { font: inherit; color: inherit; }
 .install-hint { display: flex; gap: 10px; align-items: flex-start; background: #fdf3d8; border-bottom: 1px solid #e9c46a; padding: 8px 12px; font-size: 13px; }
 .install-hint span { flex: 1; }
 .install-hint button { border: none; background: none; font-size: 18px; line-height: 1; color: var(--muted); }
+.sync-btn.syncing, .sync-dot.syncing { color: #b8860b; }
+.sync-btn.syncing { animation: sync-pulse 1.2s ease-in-out infinite; }
+.sync-btn.synced, .sync-dot.synced { color: #2f7d4f; }
+.sync-btn.error, .sync-dot.error { color: #a33b3b; }
+@keyframes sync-pulse { 50% { opacity: 0.55; } }
+@media (prefers-reduced-motion: reduce) { .sync-btn.syncing { animation: none; } }
+.owner-code { display: block; margin-top: 6px; color: var(--muted); }

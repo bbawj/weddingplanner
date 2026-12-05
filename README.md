@@ -35,9 +35,12 @@ An interactive run-of-show for the wedding day, built from the master timeline s
 
 Each planner has a **recovery phrase of 24 words**. It identifies the planner and is the key that encrypts it.
 
-1. On the first phone, tap **● Synced** (top left), then **Show this planner's 24 words**, then **Copy**. Send the words privately.
+1. On the first phone, tap the sync button (top left, e.g. **● Synced · K7QF**), then **Show this planner's 24 words**, then **Copy**. Send the words privately.
 2. On the second phone, install the app the same way and open it from the Home Screen.
-3. Tap **● Synced**, paste the words under **Use another device's planner**, and tap **Link this device**. The phone switches to the shared planner and syncs.
+3. Tap the sync button, paste the words under **Use another device's planner**, and tap **Link this device**. The phone switches to the shared planner and syncs.
+4. Check that both phones now show the same **planner code** (the four characters after the status, e.g. `K7QF`).
+
+**Sync status:** **Syncing…** while changes go up or down, **Synced** once this phone and the relay have each other's changes, and **Offline** while changes wait on the phone. A synced status doesn't say whether the *other* phone is online.
 
 **Keep the 24 words safe**, for example in a password manager. Anyone who has them can read and edit the planner. If every device loses its data, the words are the only way to get the planner back: link a fresh device and it re-downloads everything.
 
@@ -147,7 +150,7 @@ npm run seed      # regenerate src/seed/seed-data.json from "01 Master Timeline.
 
 - **One shared owner.** Every device opens the planner as the same Evolu *owner*, identified by its 24-word mnemonic (BIP39).
 - **Linking** (`linkDevice`) adds that owner on the new device, marks it as already seeded, and reloads.
-- **Status:** the button at the top shows the relay connection (Synced, Connecting… or Offline).
+- **Status:** the button at the top shows this planner's sync status from Evolu (`syncStateToOwnerSyncStatus`): Syncing…, Synced, Offline (also when the browser reports no network) or Sync error. It also shows a 4-character planner code, a hash of the owner ID, so linked devices can be compared at a glance.
 - **Tolerating sync conflicts.** Concurrent edits can produce states the UI never creates itself, such as two multi-slot events overlapping in one column. The timeline lays them out in side-by-side lanes. Action items whose event was deleted on another device are hidden.
 
 ### Offline and the PWA
