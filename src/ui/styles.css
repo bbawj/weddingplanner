@@ -60,6 +60,9 @@ input, textarea { font: inherit; color: inherit; }
 .slot-add:hover { border-color: var(--brand); color: var(--brand); }
 /* Slots under a multi-slot event: "+" sits at the right edge (gutter or side lane). */
 .covered .slot-add { left: auto; right: 4px; transform: none; width: 22px; }
+/* Slots holding events: a right gutter for "+", so it never sits on (and steals clicks from) a chip. */
+.slot.has-events { padding-right: 30px; }
+.has-events .slot-add { left: auto; right: 4px; transform: none; width: 22px; }
 /* Touch screens can't hover: keep "+" faintly visible, tucked in the bottom-left corner. */
 @media (hover: none) {
   .slot-add { opacity: 0.55; left: 8px; bottom: 7px; transform: none; width: 22px; height: 20px; font-size: 13px; }

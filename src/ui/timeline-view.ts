@@ -119,16 +119,16 @@ export function renderTimeline(root: HTMLElement, onOpen: (eventId: string) => v
       grid.append(h("div", { class: "time", style: `grid-row:${row}` }, t.label));
       cols.forEach(({ key: actor }, i) => {
         const pad = coveredPad.get(`${t.id}|${actor}`);
+        const singles = eventsStartingAt(t.id, actor).filter((e) => !isSpan(e));
         grid.append(
           h(
             "div",
             {
-              class: `cell slot${pad != null ? " covered" : ""}`,
+              // has-events: chips leave a right gutter for "+", so it never covers a chip.
+              class: `cell slot${pad != null ? " covered" : ""}${singles.length ? " has-events" : ""}`,
               style: `grid-row:${row};grid-column:${i + 2}${pad ? `;padding-left:${pad}` : ""}`,
             },
-            ...eventsStartingAt(t.id, actor)
-              .filter((e) => !isSpan(e))
-              .map((e) => chip(e, onOpen)),
+            ...singles.map((e) => chip(e, onOpen)),
             h("button", {
               class: "slot-add",
               title: "Add event here",
