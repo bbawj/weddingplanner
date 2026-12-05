@@ -1,0 +1,2059 @@
+{
+  "categories": [
+    {
+      "label": "Bridal Preparation",
+      "color": "#ebcdd7"
+    },
+    {
+      "label": "Groom Preparation",
+      "color": "#dcc9b8"
+    },
+    {
+      "label": "Vendor & Venue Set Up",
+      "color": "#cdd9c2"
+    },
+    {
+      "label": "Photography",
+      "color": "#e2d8eb"
+    },
+    {
+      "label": "Guest Movement",
+      "color": "#d9e5ed"
+    },
+    {
+      "label": "Family & Bridal Party",
+      "color": "#f0e3c5"
+    },
+    {
+      "label": "Key Wedding Moments",
+      "color": "#c47c8e"
+    },
+    {
+      "label": "Food & Reception",
+      "color": "#dde7d7"
+    },
+    {
+      "label": "Rest & Downtime",
+      "color": "#eaeaea"
+    },
+    {
+      "label": "Teardown & Logistics",
+      "color": "#f6d5c9"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sec:R2",
+      "name": "01. Morning preperation",
+      "sortOrder": 0
+    },
+    {
+      "key": "sec:R13",
+      "name": "02. Guest Arrival & Solemnisation",
+      "sortOrder": 1
+    },
+    {
+      "key": "sec:R16",
+      "name": "03. Private Time & Tea Ceremony",
+      "sortOrder": 2
+    },
+    {
+      "key": "sec:R21",
+      "name": "04. Lunch Reception & Celebration",
+      "sortOrder": 3
+    },
+    {
+      "key": "sec:R26",
+      "name": "05. Post-Wedding & Teardown",
+      "sortOrder": 4
+    }
+  ],
+  "timeBlocks": [
+    {
+      "key": "tb:R3",
+      "sectionKey": "sec:R2",
+      "label": "4:00–4:30am",
+      "startMinutes": 240,
+      "sortOrder": 0
+    },
+    {
+      "key": "tb:R4",
+      "sectionKey": "sec:R2",
+      "label": "4:30–5:00am",
+      "startMinutes": 270,
+      "sortOrder": 1
+    },
+    {
+      "key": "tb:R5",
+      "sectionKey": "sec:R2",
+      "label": "5:00–5:30am",
+      "startMinutes": 300,
+      "sortOrder": 2
+    },
+    {
+      "key": "tb:R6",
+      "sectionKey": "sec:R2",
+      "label": "5:30–6:00am",
+      "startMinutes": 330,
+      "sortOrder": 3
+    },
+    {
+      "key": "tb:R7",
+      "sectionKey": "sec:R2",
+      "label": "6:00–6:30am",
+      "startMinutes": 360,
+      "sortOrder": 4
+    },
+    {
+      "key": "tb:R8",
+      "sectionKey": "sec:R2",
+      "label": "6:30–7:00am",
+      "startMinutes": 390,
+      "sortOrder": 5
+    },
+    {
+      "key": "tb:R9",
+      "sectionKey": "sec:R2",
+      "label": "7:00–7:30am",
+      "startMinutes": 420,
+      "sortOrder": 6
+    },
+    {
+      "key": "tb:R10",
+      "sectionKey": "sec:R2",
+      "label": "7:30–8:00am",
+      "startMinutes": 450,
+      "sortOrder": 7
+    },
+    {
+      "key": "tb:R11",
+      "sectionKey": "sec:R2",
+      "label": "8:00–8:30am",
+      "startMinutes": 480,
+      "sortOrder": 8
+    },
+    {
+      "key": "tb:R12",
+      "sectionKey": "sec:R2",
+      "label": "8:30–9:00am",
+      "startMinutes": 510,
+      "sortOrder": 9
+    },
+    {
+      "key": "tb:R14",
+      "sectionKey": "sec:R13",
+      "label": "9:00–9:30am",
+      "startMinutes": 540,
+      "sortOrder": 10
+    },
+    {
+      "key": "tb:R15",
+      "sectionKey": "sec:R13",
+      "label": "9:30–10:00am",
+      "startMinutes": 570,
+      "sortOrder": 11
+    },
+    {
+      "key": "tb:R17",
+      "sectionKey": "sec:R16",
+      "label": "10:00–10:30am",
+      "startMinutes": 600,
+      "sortOrder": 12
+    },
+    {
+      "key": "tb:R18",
+      "sectionKey": "sec:R16",
+      "label": "10:30–11:00am",
+      "startMinutes": 630,
+      "sortOrder": 13
+    },
+    {
+      "key": "tb:R19",
+      "sectionKey": "sec:R16",
+      "label": "11:00–11:30am",
+      "startMinutes": 660,
+      "sortOrder": 14
+    },
+    {
+      "key": "tb:R20",
+      "sectionKey": "sec:R16",
+      "label": "11:30am–12:00pm",
+      "startMinutes": 690,
+      "sortOrder": 15
+    },
+    {
+      "key": "tb:R22",
+      "sectionKey": "sec:R21",
+      "label": "12:00–12:30pm",
+      "startMinutes": 720,
+      "sortOrder": 16
+    },
+    {
+      "key": "tb:R23",
+      "sectionKey": "sec:R21",
+      "label": "12:30–1:00pm",
+      "startMinutes": 750,
+      "sortOrder": 17
+    },
+    {
+      "key": "tb:R24",
+      "sectionKey": "sec:R21",
+      "label": "1:00–1:30pm",
+      "startMinutes": 780,
+      "sortOrder": 18
+    },
+    {
+      "key": "tb:R25",
+      "sectionKey": "sec:R21",
+      "label": "1:30–2:00pm",
+      "startMinutes": 810,
+      "sortOrder": 19
+    },
+    {
+      "key": "tb:R27",
+      "sectionKey": "sec:R26",
+      "label": "2:00–2:30pm",
+      "startMinutes": 840,
+      "sortOrder": 20
+    },
+    {
+      "key": "tb:R28",
+      "sectionKey": "sec:R26",
+      "label": "2:30–3:00pm",
+      "startMinutes": 870,
+      "sortOrder": 21
+    },
+    {
+      "key": "tb:R29",
+      "sectionKey": "sec:R26",
+      "label": "3:00pm onwards",
+      "startMinutes": 900,
+      "sortOrder": 22
+    }
+  ],
+  "events": [
+    {
+      "key": "evt:R3:bride",
+      "startTimeBlockKey": "tb:R3",
+      "endTimeBlockKey": "tb:R3",
+      "actor": "bride",
+      "category": "Bridal Preparation",
+      "description": "4:00 Wake up, freshen up & breakfast; 4:15 Hair & makeup begins",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R3:groom",
+      "startTimeBlockKey": "tb:R3",
+      "endTimeBlockKey": "tb:R7",
+      "actor": "groom",
+      "category": null,
+      "description": "Rest",
+      "isFiller": true
+    },
+    {
+      "key": "evt:R3:family",
+      "startTimeBlockKey": "tb:R3",
+      "endTimeBlockKey": "tb:R6",
+      "actor": "family",
+      "category": null,
+      "description": "Rest",
+      "isFiller": true
+    },
+    {
+      "key": "evt:R3:vendors",
+      "startTimeBlockKey": "tb:R3",
+      "endTimeBlockKey": "tb:R3",
+      "actor": "vendors",
+      "category": "Vendor & Venue Set Up",
+      "description": "HMUA arrival & setup before 4:15",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R4:bride",
+      "startTimeBlockKey": "tb:R4",
+      "endTimeBlockKey": "tb:R8",
+      "actor": "bride",
+      "category": "Bridal Preparation",
+      "description": "Hair & makeup",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R7:family",
+      "startTimeBlockKey": "tb:R7",
+      "endTimeBlockKey": "tb:R7",
+      "actor": "family",
+      "category": "Family & Bridal Party",
+      "description": "Parents wake up & prepare at Oasia",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R7:vendors",
+      "startTimeBlockKey": "tb:R7",
+      "endTimeBlockKey": "tb:R7",
+      "actor": "vendors",
+      "category": "Vendor & Venue Set Up",
+      "description": "6:15 Coordinator arrival; Check vendor access",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R8:groom",
+      "startTimeBlockKey": "tb:R8",
+      "endTimeBlockKey": "tb:R8",
+      "actor": "groom",
+      "category": "Groom Preparation",
+      "description": "6:45 Wake up & breakfast",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R8:family",
+      "startTimeBlockKey": "tb:R8",
+      "endTimeBlockKey": "tb:R8",
+      "actor": "family",
+      "category": "Family & Bridal Party",
+      "description": "Parents & bridal party prepare",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R8:vendors",
+      "startTimeBlockKey": "tb:R8",
+      "endTimeBlockKey": "tb:R8",
+      "actor": "vendors",
+      "category": "Vendor & Venue Set Up",
+      "description": "Weather assessment before 6:45; Capella setup checks",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R8:florist",
+      "startTimeBlockKey": "tb:R8",
+      "endTimeBlockKey": "tb:R8",
+      "actor": "florist",
+      "category": "Vendor & Venue Set Up",
+      "description": "6:45 Arrival ✓; Full floral installation begins",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R9:bride",
+      "startTimeBlockKey": "tb:R9",
+      "endTimeBlockKey": "tb:R9",
+      "actor": "bride",
+      "category": "Bridal Preparation",
+      "description": "7:15 HMUA completed; Get dressed & accessories",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R9:groom",
+      "startTimeBlockKey": "tb:R9",
+      "endTimeBlockKey": "tb:R9",
+      "actor": "groom",
+      "category": "Groom Preparation",
+      "description": "Grooming & dressing",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R9:family",
+      "startTimeBlockKey": "tb:R9",
+      "endTimeBlockKey": "tb:R9",
+      "actor": "family",
+      "category": "Family & Bridal Party",
+      "description": "Parents travel from Oasia; Arrive by 7:30",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R9:vendors",
+      "startTimeBlockKey": "tb:R9",
+      "endTimeBlockKey": "tb:R9",
+      "actor": "vendors",
+      "category": "Photography",
+      "description": "7:00 Photographer arrives; Detail shots & groom portraits",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R9:florist",
+      "startTimeBlockKey": "tb:R9",
+      "endTimeBlockKey": "tb:R11",
+      "actor": "florist",
+      "category": "Vendor & Venue Set Up",
+      "description": "Floral installation",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R10:bride",
+      "startTimeBlockKey": "tb:R10",
+      "endTimeBlockKey": "tb:R10",
+      "actor": "bride",
+      "category": "Key Wedding Moments",
+      "description": "7:40 Veiling; 7:55 First look begins",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R10:groom",
+      "startTimeBlockKey": "tb:R10",
+      "endTimeBlockKey": "tb:R10",
+      "actor": "groom",
+      "category": "Key Wedding Moments",
+      "description": "Final portraits; 7:55 First look",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R10:family",
+      "startTimeBlockKey": "tb:R10",
+      "endTimeBlockKey": "tb:R10",
+      "actor": "family",
+      "category": "Family & Bridal Party",
+      "description": "Parents assist with veiling; Bridal party prepares",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R10:vendors",
+      "startTimeBlockKey": "tb:R10",
+      "endTimeBlockKey": "tb:R10",
+      "actor": "vendors",
+      "category": "Vendor & Venue Set Up",
+      "description": "7:30 Saxophone setup begins; Veiling photography",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R11:bride",
+      "startTimeBlockKey": "tb:R11",
+      "endTimeBlockKey": "tb:R11",
+      "actor": "bride",
+      "category": "Key Wedding Moments",
+      "description": "First look; 8:10 Private vows; 8:25 Couple portraits",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R11:groom",
+      "startTimeBlockKey": "tb:R11",
+      "endTimeBlockKey": "tb:R11",
+      "actor": "groom",
+      "category": "Key Wedding Moments",
+      "description": "First look; 8:10 Private vows; 8:25 Couple portraits",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R11:family",
+      "startTimeBlockKey": "tb:R11",
+      "endTimeBlockKey": "tb:R11",
+      "actor": "family",
+      "category": "Family & Bridal Party",
+      "description": "Bridal party briefing; Prepare tea ceremony attire",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R11:vendors",
+      "startTimeBlockKey": "tb:R11",
+      "endTimeBlockKey": "tb:R11",
+      "actor": "vendors",
+      "category": "Vendor & Venue Set Up",
+      "description": "Photographer with couple; Saxophone setup; Floral progress check",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R12:bride",
+      "startTimeBlockKey": "tb:R12",
+      "endTimeBlockKey": "tb:R12",
+      "actor": "bride",
+      "category": "Photography",
+      "description": "Couple portraits until 8:45; Refresh & touch-ups",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R12:groom",
+      "startTimeBlockKey": "tb:R12",
+      "endTimeBlockKey": "tb:R12",
+      "actor": "groom",
+      "category": "Photography",
+      "description": "Couple portraits; Final grooming checks",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R12:family",
+      "startTimeBlockKey": "tb:R12",
+      "endTimeBlockKey": "tb:R12",
+      "actor": "family",
+      "category": "Family & Bridal Party",
+      "description": "Ushers standby; Parents refresh",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R12:vendors",
+      "startTimeBlockKey": "tb:R12",
+      "endTimeBlockKey": "tb:R12",
+      "actor": "vendors",
+      "category": "Vendor & Venue Set Up",
+      "description": "8:45 Saxophone setup complete; 8:55 Venue detail photos; Reception & tea room checks",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R12:florist",
+      "startTimeBlockKey": "tb:R12",
+      "endTimeBlockKey": "tb:R12",
+      "actor": "florist",
+      "category": "Vendor & Venue Set Up",
+      "description": "8:45 Full setup complete ✓; Final checks & clear equipment",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R14:bride",
+      "startTimeBlockKey": "tb:R14",
+      "endTimeBlockKey": "tb:R14",
+      "actor": "bride",
+      "category": "Bridal Preparation",
+      "description": "Final touch-ups; Remain indoors; 9:20 Ceremony standby",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R14:groom",
+      "startTimeBlockKey": "tb:R14",
+      "endTimeBlockKey": "tb:R14",
+      "actor": "groom",
+      "category": "Groom Preparation",
+      "description": "Welcome guests at Lawn; 9:20 Ceremony standby",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R14:family",
+      "startTimeBlockKey": "tb:R14",
+      "endTimeBlockKey": "tb:R14",
+      "actor": "family",
+      "category": "Family & Bridal Party",
+      "description": "Welcome & seat guests; Witnesses & bridal party standby",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R14:friends",
+      "startTimeBlockKey": "tb:R14",
+      "endTimeBlockKey": "tb:R14",
+      "actor": "friends",
+      "category": "Guest Movement",
+      "description": "Arrive at Capella; Welcome refreshments; 9:05 onwards seating",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R14:vendors",
+      "startTimeBlockKey": "tb:R14",
+      "endTimeBlockKey": "tb:R14",
+      "actor": "vendors",
+      "category": null,
+      "description": "Solemniser check-in; Live saxophone; Final ceremony cues",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R14:florist",
+      "startTimeBlockKey": "tb:R14",
+      "endTimeBlockKey": "tb:R14",
+      "actor": "florist",
+      "category": null,
+      "description": "Final floral checks; Standby",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R15:bride",
+      "startTimeBlockKey": "tb:R15",
+      "endTimeBlockKey": "tb:R15",
+      "actor": "bride",
+      "category": "Key Wedding Moments",
+      "description": "Solemnisation",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R15:groom",
+      "startTimeBlockKey": "tb:R15",
+      "endTimeBlockKey": "tb:R15",
+      "actor": "groom",
+      "category": "Key Wedding Moments",
+      "description": "Solemnisation",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R15:family",
+      "startTimeBlockKey": "tb:R15",
+      "endTimeBlockKey": "tb:R15",
+      "actor": "family",
+      "category": "Key Wedding Moments",
+      "description": "Solemnisation",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R15:friends",
+      "startTimeBlockKey": "tb:R15",
+      "endTimeBlockKey": "tb:R15",
+      "actor": "friends",
+      "category": "Key Wedding Moments",
+      "description": "Solemnisation",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R15:vendors",
+      "startTimeBlockKey": "tb:R15",
+      "endTimeBlockKey": "tb:R15",
+      "actor": "vendors",
+      "category": null,
+      "description": "Processional; Vows & ring exchange; Signing & recessional",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R15:florist",
+      "startTimeBlockKey": "tb:R15",
+      "endTimeBlockKey": "tb:R15",
+      "actor": "florist",
+      "category": null,
+      "description": "Standby for relocation",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R17:bride",
+      "startTimeBlockKey": "tb:R17",
+      "endTimeBlockKey": "tb:R17",
+      "actor": "bride",
+      "category": "Key Wedding Moments",
+      "description": "10:00–10:15 Private time with husband & gown change; 10:20 Tea ceremony begins",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R17:groom",
+      "startTimeBlockKey": "tb:R17",
+      "endTimeBlockKey": "tb:R17",
+      "actor": "groom",
+      "category": "Key Wedding Moments",
+      "description": "10:00–10:15 Private time with wife; Accompany bride to Pineapple Room",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R17:family",
+      "startTimeBlockKey": "tb:R17",
+      "endTimeBlockKey": "tb:R17",
+      "actor": "family",
+      "category": "Family & Bridal Party",
+      "description": "Family heads to Pineapple Room; Prepare tea ceremony sequence",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R17:friends",
+      "startTimeBlockKey": "tb:R17",
+      "endTimeBlockKey": "tb:R17",
+      "actor": "friends",
+      "category": "Food & Reception",
+      "description": "Head to Chef's Table; Matcha & shio pan live stations",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R17:vendors",
+      "startTimeBlockKey": "tb:R17",
+      "endTimeBlockKey": "tb:R17",
+      "actor": "vendors",
+      "category": null,
+      "description": "Escort guests to respective venues; Tea ceremony ready before couple arrives; Live stations commence",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R17:florist",
+      "startTimeBlockKey": "tb:R17",
+      "endTimeBlockKey": "tb:R17",
+      "actor": "florist",
+      "category": null,
+      "description": "Dismantle & transport arches to Chef's Table",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R18:bride",
+      "startTimeBlockKey": "tb:R18",
+      "endTimeBlockKey": "tb:R18",
+      "actor": "bride",
+      "category": "Key Wedding Moments",
+      "description": "Tea ceremony",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R18:groom",
+      "startTimeBlockKey": "tb:R18",
+      "endTimeBlockKey": "tb:R18",
+      "actor": "groom",
+      "category": "Key Wedding Moments",
+      "description": "Tea ceremony",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R18:family",
+      "startTimeBlockKey": "tb:R18",
+      "endTimeBlockKey": "tb:R18",
+      "actor": "family",
+      "category": "Key Wedding Moments",
+      "description": "Tea ceremony",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R18:friends",
+      "startTimeBlockKey": "tb:R18",
+      "endTimeBlockKey": "tb:R18",
+      "actor": "friends",
+      "category": "Food & Reception",
+      "description": "Matcha & shio pan; Mingling & guestbook",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R18:vendors",
+      "startTimeBlockKey": "tb:R18",
+      "endTimeBlockKey": "tb:R18",
+      "actor": "vendors",
+      "category": null,
+      "description": "Tea ceremony photography; Live station service",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R18:florist",
+      "startTimeBlockKey": "tb:R18",
+      "endTimeBlockKey": "tb:R18",
+      "actor": "florist",
+      "category": null,
+      "description": "Reinstall arches at Chef's Table",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R19:bride",
+      "startTimeBlockKey": "tb:R19",
+      "endTimeBlockKey": "tb:R19",
+      "actor": "bride",
+      "category": "Bridal Preparation",
+      "description": "11:20 Tea ceremony ends; Change back into wedding gown",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R19:groom",
+      "startTimeBlockKey": "tb:R19",
+      "endTimeBlockKey": "tb:R19",
+      "actor": "groom",
+      "category": null,
+      "description": "11:20 Tea ceremony ends; Refresh & wait for bride",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R19:family",
+      "startTimeBlockKey": "tb:R19",
+      "endTimeBlockKey": "tb:R19",
+      "actor": "family",
+      "category": "Guest Movement",
+      "description": "11:20 Family heads to Chef's Table",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R19:friends",
+      "startTimeBlockKey": "tb:R19",
+      "endTimeBlockKey": "tb:R19",
+      "actor": "friends",
+      "category": "Food & Reception",
+      "description": "Refreshments & mingling; Welcome family",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R19:vendors",
+      "startTimeBlockKey": "tb:R19",
+      "endTimeBlockKey": "tb:R19",
+      "actor": "vendors",
+      "category": null,
+      "description": "Buffet readiness checks; Prepare couple's arrival",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R19:florist",
+      "startTimeBlockKey": "tb:R19",
+      "endTimeBlockKey": "tb:R19",
+      "actor": "florist",
+      "category": null,
+      "description": "Final floral touch-ups; Target handover by 11:15",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R20:bride",
+      "startTimeBlockKey": "tb:R20",
+      "endTimeBlockKey": "tb:R20",
+      "actor": "bride",
+      "category": "Key Wedding Moments",
+      "description": "11:35 Gown change complete; 11:40 Arrive at Chef's Table together",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R20:groom",
+      "startTimeBlockKey": "tb:R20",
+      "endTimeBlockKey": "tb:R20",
+      "actor": "groom",
+      "category": null,
+      "description": "11:40 Arrive at Chef's Table together",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R20:family",
+      "startTimeBlockKey": "tb:R20",
+      "endTimeBlockKey": "tb:R20",
+      "actor": "family",
+      "category": "Vendor & Venue Set Up",
+      "description": "Settle in for lunch",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R20:friends",
+      "startTimeBlockKey": "tb:R20",
+      "endTimeBlockKey": "tb:R20",
+      "actor": "friends",
+      "category": "Food & Reception",
+      "description": "11:40 Buffet lunch begins",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R20:vendors",
+      "startTimeBlockKey": "tb:R20",
+      "endTimeBlockKey": "tb:R20",
+      "actor": "vendors",
+      "category": null,
+      "description": "Cue couple's arrival; Open buffet; Reception photography",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R20:florist",
+      "startTimeBlockKey": "tb:R20",
+      "endTimeBlockKey": "tb:R20",
+      "actor": "florist",
+      "category": null,
+      "description": "Relocation completed; Standby as agreed",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R22:bride",
+      "startTimeBlockKey": "tb:R22",
+      "endTimeBlockKey": "tb:R22",
+      "actor": "bride",
+      "category": "Food & Reception",
+      "description": "Enjoy lunch & mingle",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R22:groom",
+      "startTimeBlockKey": "tb:R22",
+      "endTimeBlockKey": "tb:R22",
+      "actor": "groom",
+      "category": "Food & Reception",
+      "description": "Enjoy lunch & mingle",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R22:family",
+      "startTimeBlockKey": "tb:R22",
+      "endTimeBlockKey": "tb:R22",
+      "actor": "family",
+      "category": "Vendor & Venue Set Up",
+      "description": "Buffet lunch",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R22:friends",
+      "startTimeBlockKey": "tb:R22",
+      "endTimeBlockKey": "tb:R22",
+      "actor": "friends",
+      "category": "Vendor & Venue Set Up",
+      "description": "Buffet lunch",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R22:vendors",
+      "startTimeBlockKey": "tb:R22",
+      "endTimeBlockKey": "tb:R22",
+      "actor": "vendors",
+      "category": "Vendor & Venue Set Up",
+      "description": "Buffet service; Casual photography",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R23:bride",
+      "startTimeBlockKey": "tb:R23",
+      "endTimeBlockKey": "tb:R23",
+      "actor": "bride",
+      "category": "Key Wedding Moments",
+      "description": "Cake cutting; Optional thank-you speech",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R23:groom",
+      "startTimeBlockKey": "tb:R23",
+      "endTimeBlockKey": "tb:R23",
+      "actor": "groom",
+      "category": "Key Wedding Moments",
+      "description": "Cake cutting; Optional thank-you speech",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R23:family",
+      "startTimeBlockKey": "tb:R23",
+      "endTimeBlockKey": "tb:R23",
+      "actor": "family",
+      "category": "Key Wedding Moments",
+      "description": "Join celebration",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R23:friends",
+      "startTimeBlockKey": "tb:R23",
+      "endTimeBlockKey": "tb:R23",
+      "actor": "friends",
+      "category": "Vendor & Venue Set Up",
+      "description": "Join celebration; Dessert",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R23:vendors",
+      "startTimeBlockKey": "tb:R23",
+      "endTimeBlockKey": "tb:R23",
+      "actor": "vendors",
+      "category": "Food & Reception",
+      "description": "Cake cutting cues; Photography & cake service",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R24:bride",
+      "startTimeBlockKey": "tb:R24",
+      "endTimeBlockKey": "tb:R24",
+      "actor": "bride",
+      "category": "Photography",
+      "description": "Dessert, mingle & photos",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R24:groom",
+      "startTimeBlockKey": "tb:R24",
+      "endTimeBlockKey": "tb:R24",
+      "actor": "groom",
+      "category": "Photography",
+      "description": "Dessert, mingle & photos",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R24:family",
+      "startTimeBlockKey": "tb:R24",
+      "endTimeBlockKey": "tb:R24",
+      "actor": "family",
+      "category": "Photography",
+      "description": "Family portraits & mingling",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R24:friends",
+      "startTimeBlockKey": "tb:R24",
+      "endTimeBlockKey": "tb:R24",
+      "actor": "friends",
+      "category": "Vendor & Venue Set Up",
+      "description": "Dessert & casual photos",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R24:vendors",
+      "startTimeBlockKey": "tb:R24",
+      "endTimeBlockKey": "tb:R24",
+      "actor": "vendors",
+      "category": "Food & Reception",
+      "description": "Photography; Optional programme (TBC)",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R25:bride",
+      "startTimeBlockKey": "tb:R25",
+      "endTimeBlockKey": "tb:R25",
+      "actor": "bride",
+      "category": "Guest Movement",
+      "description": "Guest photos & farewell",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R25:groom",
+      "startTimeBlockKey": "tb:R25",
+      "endTimeBlockKey": "tb:R25",
+      "actor": "groom",
+      "category": "Guest Movement",
+      "description": "Guest photos & farewell",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R25:family",
+      "startTimeBlockKey": "tb:R25",
+      "endTimeBlockKey": "tb:R25",
+      "actor": "family",
+      "category": "Guest Movement",
+      "description": "Mingle & farewell",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R25:friends",
+      "startTimeBlockKey": "tb:R25",
+      "endTimeBlockKey": "tb:R25",
+      "actor": "friends",
+      "category": "Guest Movement",
+      "description": "Collect favours & depart",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R25:vendors",
+      "startTimeBlockKey": "tb:R25",
+      "endTimeBlockKey": "tb:R25",
+      "actor": "vendors",
+      "category": "Food & Reception",
+      "description": "Guest farewell; Prepare for teardown",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R25:florist",
+      "startTimeBlockKey": "tb:R25",
+      "endTimeBlockKey": "tb:R25",
+      "actor": "florist",
+      "category": null,
+      "description": "Teardown standby",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R27:bride",
+      "startTimeBlockKey": "tb:R27",
+      "endTimeBlockKey": "tb:R27",
+      "actor": "bride",
+      "category": null,
+      "description": "Rest & refresh",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R27:groom",
+      "startTimeBlockKey": "tb:R27",
+      "endTimeBlockKey": "tb:R27",
+      "actor": "groom",
+      "category": null,
+      "description": "Rest & refresh",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R27:family",
+      "startTimeBlockKey": "tb:R27",
+      "endTimeBlockKey": "tb:R27",
+      "actor": "family",
+      "category": "Teardown & Logistics",
+      "description": "Bridal party collects gifts, ang baos, guestbook & belongings",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R27:vendors",
+      "startTimeBlockKey": "tb:R27",
+      "endTimeBlockKey": "tb:R27",
+      "actor": "vendors",
+      "category": "Teardown & Logistics",
+      "description": "Vendor teardown; Collect stationery & equipment",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R27:florist",
+      "startTimeBlockKey": "tb:R27",
+      "endTimeBlockKey": "tb:R27",
+      "actor": "florist",
+      "category": "Teardown & Logistics",
+      "description": "Floral teardown",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R28:bride",
+      "startTimeBlockKey": "tb:R28",
+      "endTimeBlockKey": "tb:R28",
+      "actor": "bride",
+      "category": null,
+      "description": "Free & easy",
+      "isFiller": true
+    },
+    {
+      "key": "evt:R28:groom",
+      "startTimeBlockKey": "tb:R28",
+      "endTimeBlockKey": "tb:R28",
+      "actor": "groom",
+      "category": null,
+      "description": "Free & easy",
+      "isFiller": true
+    },
+    {
+      "key": "evt:R28:family",
+      "startTimeBlockKey": "tb:R28",
+      "endTimeBlockKey": "tb:R28",
+      "actor": "family",
+      "category": "Teardown & Logistics",
+      "description": "Return belongings to couple",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R28:vendors",
+      "startTimeBlockKey": "tb:R28",
+      "endTimeBlockKey": "tb:R28",
+      "actor": "vendors",
+      "category": "Teardown & Logistics",
+      "description": "Final venue sweep & handover",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R28:florist",
+      "startTimeBlockKey": "tb:R28",
+      "endTimeBlockKey": "tb:R28",
+      "actor": "florist",
+      "category": "Teardown & Logistics",
+      "description": "Complete teardown",
+      "isFiller": false
+    },
+    {
+      "key": "evt:R29:bride",
+      "startTimeBlockKey": "tb:R29",
+      "endTimeBlockKey": "tb:R29",
+      "actor": "bride",
+      "category": null,
+      "description": "Enjoy married life ♡",
+      "isFiller": true
+    },
+    {
+      "key": "evt:R29:groom",
+      "startTimeBlockKey": "tb:R29",
+      "endTimeBlockKey": "tb:R29",
+      "actor": "groom",
+      "category": null,
+      "description": "Enjoy married life ♡",
+      "isFiller": true
+    },
+    {
+      "key": "evt:R29:family",
+      "startTimeBlockKey": "tb:R29",
+      "endTimeBlockKey": "tb:R29",
+      "actor": "family",
+      "category": null,
+      "description": "Off duty",
+      "isFiller": true
+    },
+    {
+      "key": "evt:R29:vendors",
+      "startTimeBlockKey": "tb:R29",
+      "endTimeBlockKey": "tb:R29",
+      "actor": "vendors",
+      "category": null,
+      "description": "Off duty",
+      "isFiller": true
+    },
+    {
+      "key": "evt:R29:florist",
+      "startTimeBlockKey": "tb:R29",
+      "endTimeBlockKey": "tb:R29",
+      "actor": "florist",
+      "category": null,
+      "description": "Off duty",
+      "isFiller": true
+    }
+  ],
+  "actionItems": [
+    {
+      "key": "ai:R3:bride:0",
+      "eventKey": "evt:R3:bride",
+      "text": "4:00 Wake up, freshen up & breakfast",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R3:bride:1",
+      "eventKey": "evt:R3:bride",
+      "text": "4:15 Hair & makeup begins",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R3:vendors:0",
+      "eventKey": "evt:R3:vendors",
+      "text": "HMUA arrival & setup before 4:15",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R4:bride:0",
+      "eventKey": "evt:R4:bride",
+      "text": "Hair & makeup",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R7:family:0",
+      "eventKey": "evt:R7:family",
+      "text": "Parents wake up & prepare at Oasia",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R7:vendors:0",
+      "eventKey": "evt:R7:vendors",
+      "text": "6:15 Coordinator arrival",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R7:vendors:1",
+      "eventKey": "evt:R7:vendors",
+      "text": "Check vendor access",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R8:groom:0",
+      "eventKey": "evt:R8:groom",
+      "text": "6:45 Wake up & breakfast",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R8:family:0",
+      "eventKey": "evt:R8:family",
+      "text": "Parents & bridal party prepare",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R8:vendors:0",
+      "eventKey": "evt:R8:vendors",
+      "text": "Weather assessment before 6:45",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R8:vendors:1",
+      "eventKey": "evt:R8:vendors",
+      "text": "Capella setup checks",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R8:florist:0",
+      "eventKey": "evt:R8:florist",
+      "text": "6:45 Arrival ✓",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R8:florist:1",
+      "eventKey": "evt:R8:florist",
+      "text": "Full floral installation begins",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R9:bride:0",
+      "eventKey": "evt:R9:bride",
+      "text": "7:15 HMUA completed",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R9:bride:1",
+      "eventKey": "evt:R9:bride",
+      "text": "Get dressed & accessories",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R9:groom:0",
+      "eventKey": "evt:R9:groom",
+      "text": "Grooming & dressing",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R9:family:0",
+      "eventKey": "evt:R9:family",
+      "text": "Parents travel from Oasia",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R9:family:1",
+      "eventKey": "evt:R9:family",
+      "text": "Arrive by 7:30",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R9:vendors:0",
+      "eventKey": "evt:R9:vendors",
+      "text": "7:00 Photographer arrives",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R9:vendors:1",
+      "eventKey": "evt:R9:vendors",
+      "text": "Detail shots & groom portraits",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R9:florist:0",
+      "eventKey": "evt:R9:florist",
+      "text": "Floral installation",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R10:bride:0",
+      "eventKey": "evt:R10:bride",
+      "text": "7:40 Veiling",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R10:bride:1",
+      "eventKey": "evt:R10:bride",
+      "text": "7:55 First look begins",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R10:groom:0",
+      "eventKey": "evt:R10:groom",
+      "text": "Final portraits",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R10:groom:1",
+      "eventKey": "evt:R10:groom",
+      "text": "7:55 First look",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R10:family:0",
+      "eventKey": "evt:R10:family",
+      "text": "Parents assist with veiling",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R10:family:1",
+      "eventKey": "evt:R10:family",
+      "text": "Bridal party prepares",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R10:vendors:0",
+      "eventKey": "evt:R10:vendors",
+      "text": "7:30 Saxophone setup begins",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R10:vendors:1",
+      "eventKey": "evt:R10:vendors",
+      "text": "Veiling photography",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R11:bride:0",
+      "eventKey": "evt:R11:bride",
+      "text": "First look",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R11:bride:1",
+      "eventKey": "evt:R11:bride",
+      "text": "8:10 Private vows",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R11:bride:2",
+      "eventKey": "evt:R11:bride",
+      "text": "8:25 Couple portraits",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R11:groom:0",
+      "eventKey": "evt:R11:groom",
+      "text": "First look",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R11:groom:1",
+      "eventKey": "evt:R11:groom",
+      "text": "8:10 Private vows",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R11:groom:2",
+      "eventKey": "evt:R11:groom",
+      "text": "8:25 Couple portraits",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R11:family:0",
+      "eventKey": "evt:R11:family",
+      "text": "Bridal party briefing",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R11:family:1",
+      "eventKey": "evt:R11:family",
+      "text": "Prepare tea ceremony attire",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R11:vendors:0",
+      "eventKey": "evt:R11:vendors",
+      "text": "Photographer with couple",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R11:vendors:1",
+      "eventKey": "evt:R11:vendors",
+      "text": "Saxophone setup",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R11:vendors:2",
+      "eventKey": "evt:R11:vendors",
+      "text": "Floral progress check",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R12:bride:0",
+      "eventKey": "evt:R12:bride",
+      "text": "Couple portraits until 8:45",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R12:bride:1",
+      "eventKey": "evt:R12:bride",
+      "text": "Refresh & touch-ups",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R12:groom:0",
+      "eventKey": "evt:R12:groom",
+      "text": "Couple portraits",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R12:groom:1",
+      "eventKey": "evt:R12:groom",
+      "text": "Final grooming checks",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R12:family:0",
+      "eventKey": "evt:R12:family",
+      "text": "Ushers standby",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R12:family:1",
+      "eventKey": "evt:R12:family",
+      "text": "Parents refresh",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R12:vendors:0",
+      "eventKey": "evt:R12:vendors",
+      "text": "8:45 Saxophone setup complete",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R12:vendors:1",
+      "eventKey": "evt:R12:vendors",
+      "text": "8:55 Venue detail photos",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R12:vendors:2",
+      "eventKey": "evt:R12:vendors",
+      "text": "Reception & tea room checks",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R12:florist:0",
+      "eventKey": "evt:R12:florist",
+      "text": "8:45 Full setup complete ✓",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R12:florist:1",
+      "eventKey": "evt:R12:florist",
+      "text": "Final checks & clear equipment",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R14:bride:0",
+      "eventKey": "evt:R14:bride",
+      "text": "Final touch-ups",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R14:bride:1",
+      "eventKey": "evt:R14:bride",
+      "text": "Remain indoors",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R14:bride:2",
+      "eventKey": "evt:R14:bride",
+      "text": "9:20 Ceremony standby",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R14:groom:0",
+      "eventKey": "evt:R14:groom",
+      "text": "Welcome guests at Lawn",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R14:groom:1",
+      "eventKey": "evt:R14:groom",
+      "text": "9:20 Ceremony standby",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R14:family:0",
+      "eventKey": "evt:R14:family",
+      "text": "Welcome & seat guests",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R14:family:1",
+      "eventKey": "evt:R14:family",
+      "text": "Witnesses & bridal party standby",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R14:friends:0",
+      "eventKey": "evt:R14:friends",
+      "text": "Arrive at Capella",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R14:friends:1",
+      "eventKey": "evt:R14:friends",
+      "text": "Welcome refreshments",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R14:friends:2",
+      "eventKey": "evt:R14:friends",
+      "text": "9:05 onwards seating",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R14:vendors:0",
+      "eventKey": "evt:R14:vendors",
+      "text": "Solemniser check-in",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R14:vendors:1",
+      "eventKey": "evt:R14:vendors",
+      "text": "Live saxophone",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R14:vendors:2",
+      "eventKey": "evt:R14:vendors",
+      "text": "Final ceremony cues",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R14:florist:0",
+      "eventKey": "evt:R14:florist",
+      "text": "Final floral checks",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R14:florist:1",
+      "eventKey": "evt:R14:florist",
+      "text": "Standby",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R15:bride:0",
+      "eventKey": "evt:R15:bride",
+      "text": "Solemnisation",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R15:groom:0",
+      "eventKey": "evt:R15:groom",
+      "text": "Solemnisation",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R15:family:0",
+      "eventKey": "evt:R15:family",
+      "text": "Solemnisation",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R15:friends:0",
+      "eventKey": "evt:R15:friends",
+      "text": "Solemnisation",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R15:vendors:0",
+      "eventKey": "evt:R15:vendors",
+      "text": "Processional",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R15:vendors:1",
+      "eventKey": "evt:R15:vendors",
+      "text": "Vows & ring exchange",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R15:vendors:2",
+      "eventKey": "evt:R15:vendors",
+      "text": "Signing & recessional",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R15:florist:0",
+      "eventKey": "evt:R15:florist",
+      "text": "Standby for relocation",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R17:bride:0",
+      "eventKey": "evt:R17:bride",
+      "text": "10:00–10:15 Private time with husband & gown change",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R17:bride:1",
+      "eventKey": "evt:R17:bride",
+      "text": "10:20 Tea ceremony begins",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R17:groom:0",
+      "eventKey": "evt:R17:groom",
+      "text": "10:00–10:15 Private time with wife",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R17:groom:1",
+      "eventKey": "evt:R17:groom",
+      "text": "Accompany bride to Pineapple Room",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R17:family:0",
+      "eventKey": "evt:R17:family",
+      "text": "Family heads to Pineapple Room",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R17:family:1",
+      "eventKey": "evt:R17:family",
+      "text": "Prepare tea ceremony sequence",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R17:friends:0",
+      "eventKey": "evt:R17:friends",
+      "text": "Head to Chef's Table",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R17:friends:1",
+      "eventKey": "evt:R17:friends",
+      "text": "Matcha & shio pan live stations",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R17:vendors:0",
+      "eventKey": "evt:R17:vendors",
+      "text": "Escort guests to respective venues",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R17:vendors:1",
+      "eventKey": "evt:R17:vendors",
+      "text": "Tea ceremony ready before couple arrives",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R17:vendors:2",
+      "eventKey": "evt:R17:vendors",
+      "text": "Live stations commence",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R17:florist:0",
+      "eventKey": "evt:R17:florist",
+      "text": "Dismantle & transport arches to Chef's Table",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R18:bride:0",
+      "eventKey": "evt:R18:bride",
+      "text": "Tea ceremony",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R18:groom:0",
+      "eventKey": "evt:R18:groom",
+      "text": "Tea ceremony",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R18:family:0",
+      "eventKey": "evt:R18:family",
+      "text": "Tea ceremony",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R18:friends:0",
+      "eventKey": "evt:R18:friends",
+      "text": "Matcha & shio pan",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R18:friends:1",
+      "eventKey": "evt:R18:friends",
+      "text": "Mingling & guestbook",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R18:vendors:0",
+      "eventKey": "evt:R18:vendors",
+      "text": "Tea ceremony photography",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R18:vendors:1",
+      "eventKey": "evt:R18:vendors",
+      "text": "Live station service",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R18:florist:0",
+      "eventKey": "evt:R18:florist",
+      "text": "Reinstall arches at Chef's Table",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R19:bride:0",
+      "eventKey": "evt:R19:bride",
+      "text": "11:20 Tea ceremony ends",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R19:bride:1",
+      "eventKey": "evt:R19:bride",
+      "text": "Change back into wedding gown",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R19:groom:0",
+      "eventKey": "evt:R19:groom",
+      "text": "11:20 Tea ceremony ends",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R19:groom:1",
+      "eventKey": "evt:R19:groom",
+      "text": "Refresh & wait for bride",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R19:family:0",
+      "eventKey": "evt:R19:family",
+      "text": "11:20 Family heads to Chef's Table",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R19:friends:0",
+      "eventKey": "evt:R19:friends",
+      "text": "Refreshments & mingling",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R19:friends:1",
+      "eventKey": "evt:R19:friends",
+      "text": "Welcome family",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R19:vendors:0",
+      "eventKey": "evt:R19:vendors",
+      "text": "Buffet readiness checks",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R19:vendors:1",
+      "eventKey": "evt:R19:vendors",
+      "text": "Prepare couple's arrival",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R19:florist:0",
+      "eventKey": "evt:R19:florist",
+      "text": "Final floral touch-ups",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R19:florist:1",
+      "eventKey": "evt:R19:florist",
+      "text": "Target handover by 11:15",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R20:bride:0",
+      "eventKey": "evt:R20:bride",
+      "text": "11:35 Gown change complete",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R20:bride:1",
+      "eventKey": "evt:R20:bride",
+      "text": "11:40 Arrive at Chef's Table together",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R20:groom:0",
+      "eventKey": "evt:R20:groom",
+      "text": "11:40 Arrive at Chef's Table together",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R20:family:0",
+      "eventKey": "evt:R20:family",
+      "text": "Settle in for lunch",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R20:friends:0",
+      "eventKey": "evt:R20:friends",
+      "text": "11:40 Buffet lunch begins",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R20:vendors:0",
+      "eventKey": "evt:R20:vendors",
+      "text": "Cue couple's arrival",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R20:vendors:1",
+      "eventKey": "evt:R20:vendors",
+      "text": "Open buffet",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R20:vendors:2",
+      "eventKey": "evt:R20:vendors",
+      "text": "Reception photography",
+      "sortOrder": 2
+    },
+    {
+      "key": "ai:R20:florist:0",
+      "eventKey": "evt:R20:florist",
+      "text": "Relocation completed",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R20:florist:1",
+      "eventKey": "evt:R20:florist",
+      "text": "Standby as agreed",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R22:bride:0",
+      "eventKey": "evt:R22:bride",
+      "text": "Enjoy lunch & mingle",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R22:groom:0",
+      "eventKey": "evt:R22:groom",
+      "text": "Enjoy lunch & mingle",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R22:family:0",
+      "eventKey": "evt:R22:family",
+      "text": "Buffet lunch",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R22:friends:0",
+      "eventKey": "evt:R22:friends",
+      "text": "Buffet lunch",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R22:vendors:0",
+      "eventKey": "evt:R22:vendors",
+      "text": "Buffet service",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R22:vendors:1",
+      "eventKey": "evt:R22:vendors",
+      "text": "Casual photography",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R23:bride:0",
+      "eventKey": "evt:R23:bride",
+      "text": "Cake cutting",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R23:bride:1",
+      "eventKey": "evt:R23:bride",
+      "text": "Optional thank-you speech",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R23:groom:0",
+      "eventKey": "evt:R23:groom",
+      "text": "Cake cutting",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R23:groom:1",
+      "eventKey": "evt:R23:groom",
+      "text": "Optional thank-you speech",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R23:family:0",
+      "eventKey": "evt:R23:family",
+      "text": "Join celebration",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R23:friends:0",
+      "eventKey": "evt:R23:friends",
+      "text": "Join celebration",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R23:friends:1",
+      "eventKey": "evt:R23:friends",
+      "text": "Dessert",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R23:vendors:0",
+      "eventKey": "evt:R23:vendors",
+      "text": "Cake cutting cues",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R23:vendors:1",
+      "eventKey": "evt:R23:vendors",
+      "text": "Photography & cake service",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R24:bride:0",
+      "eventKey": "evt:R24:bride",
+      "text": "Dessert, mingle & photos",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R24:groom:0",
+      "eventKey": "evt:R24:groom",
+      "text": "Dessert, mingle & photos",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R24:family:0",
+      "eventKey": "evt:R24:family",
+      "text": "Family portraits & mingling",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R24:friends:0",
+      "eventKey": "evt:R24:friends",
+      "text": "Dessert & casual photos",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R24:vendors:0",
+      "eventKey": "evt:R24:vendors",
+      "text": "Photography",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R24:vendors:1",
+      "eventKey": "evt:R24:vendors",
+      "text": "Optional programme (TBC)",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R25:bride:0",
+      "eventKey": "evt:R25:bride",
+      "text": "Guest photos & farewell",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R25:groom:0",
+      "eventKey": "evt:R25:groom",
+      "text": "Guest photos & farewell",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R25:family:0",
+      "eventKey": "evt:R25:family",
+      "text": "Mingle & farewell",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R25:friends:0",
+      "eventKey": "evt:R25:friends",
+      "text": "Collect favours & depart",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R25:vendors:0",
+      "eventKey": "evt:R25:vendors",
+      "text": "Guest farewell",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R25:vendors:1",
+      "eventKey": "evt:R25:vendors",
+      "text": "Prepare for teardown",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R25:florist:0",
+      "eventKey": "evt:R25:florist",
+      "text": "Teardown standby",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R27:bride:0",
+      "eventKey": "evt:R27:bride",
+      "text": "Rest & refresh",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R27:groom:0",
+      "eventKey": "evt:R27:groom",
+      "text": "Rest & refresh",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R27:family:0",
+      "eventKey": "evt:R27:family",
+      "text": "Bridal party collects gifts, ang baos, guestbook & belongings",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R27:vendors:0",
+      "eventKey": "evt:R27:vendors",
+      "text": "Vendor teardown",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R27:vendors:1",
+      "eventKey": "evt:R27:vendors",
+      "text": "Collect stationery & equipment",
+      "sortOrder": 1
+    },
+    {
+      "key": "ai:R27:florist:0",
+      "eventKey": "evt:R27:florist",
+      "text": "Floral teardown",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R28:family:0",
+      "eventKey": "evt:R28:family",
+      "text": "Return belongings to couple",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R28:vendors:0",
+      "eventKey": "evt:R28:vendors",
+      "text": "Final venue sweep & handover",
+      "sortOrder": 0
+    },
+    {
+      "key": "ai:R28:florist:0",
+      "eventKey": "evt:R28:florist",
+      "text": "Complete teardown",
+      "sortOrder": 0
+    }
+  ]
+}

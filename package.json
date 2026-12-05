@@ -1,0 +1,28 @@
+{
+  "name": "weddingplanner",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "seed": "tsx scripts/generate-seed.ts",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "tsx --test tests/unit/*.test.ts",
+    "test:e2e": "NODE_OPTIONS=\"--loader tsx --no-warnings\" playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "^26.6.11",
+    "node-html-parser": "^9.0.10",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "dependencies": {
+    "@evolu/common": "8.30.0",
+    "@evolu/web": "3.9.1"
+  }
+}
